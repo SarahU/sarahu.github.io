@@ -1,5 +1,4 @@
 # Sarah U's blog-site
 
-I'm a polyglot developer specialising in Data & Backend Engineering.
-I'm a Staff Engineer & Technical Leader.
+I'm a data and software engineer.
 Welcome to my website!
